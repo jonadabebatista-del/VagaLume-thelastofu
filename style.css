@@ -5,16 +5,16 @@
 }
 
 body {
-    font-family: 'Georgia', serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
-    background-color: #f4f1ea;
-    color: #1f1f1f;
+    background-color: #e6e8e3;
+    color: #1c211d;
     transition: background-color 0.3s, color 0.3s;
 }
 
 /* Barra de Acessibilidade */
 .menu-acessibilidade {
-    background-color: #1a1a1d;
+    background-color: #141a15;
     color: #fff;
     padding: 12px 20px;
     display: flex;
@@ -22,28 +22,30 @@ body {
     align-items: center;
     justify-content: center;
     gap: 10px;
-    border-bottom: 3px solid #6f2232;
+    border-bottom: 3px solid #d4a328;
 }
 
-.gif-acessibilidade {
-    height: 40px;
-    border-radius: 5px;
+.icone-topo {
+    font-size: 24px;
+    margin-right: 5px;
 }
 
 .menu-acessibilidade button {
-    background-color: #4e4e50;
-    color: #ffffff;
-    border: 1px solid #950740;
+    background-color: #2c382e;
+    color: #f4f4f0;
+    border: 1px solid #d4a328;
     padding: 8px 14px;
     border-radius: 5px;
     cursor: pointer;
     font-family: inherit;
     font-size: 14px;
+    font-weight: bold;
     transition: background 0.2s;
 }
 
 .menu-acessibilidade button:hover {
-    background-color: #6f2232;
+    background-color: #d4a328;
+    color: #141a15;
 }
 
 /* Container Principal */
@@ -57,11 +59,11 @@ body {
 .cabecalho-blog {
     text-align: center;
     padding: 30px 20px;
-    background-color: #252529;
-    color: #f4f1ea;
+    background: linear-gradient(135deg, #1b261d 0%, #2f3e31 100%);
+    color: #f4f4f0;
     border-radius: 8px;
     margin-bottom: 30px;
-    border: 2px solid #4e4e50;
+    border: 2px solid #4a5d4e;
 }
 
 .topo-layout {
@@ -69,12 +71,17 @@ body {
     justify-content: space-between;
     align-items: center;
     margin-bottom: 15px;
-    font-size: 14px;
-    color: #b0a8b9;
+    font-size: 13px;
+    color: #b7c4b9;
 }
 
-.logo-blog {
-    max-height: 60px;
+.badge-logo {
+    background-color: #d4a328;
+    color: #141a15;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    letter-spacing: 1px;
 }
 
 .titulo-blog .parte-um {
@@ -82,21 +89,21 @@ body {
     font-size: 36px;
     letter-spacing: 2px;
     text-transform: uppercase;
-    color: #e0aaff;
+    color: #eab63e;
 }
 
 .titulo-blog .parte-dois {
     display: block;
     font-size: 20px;
     font-weight: normal;
-    color: #cccccc;
+    color: #d8e2dc;
     margin-top: 5px;
 }
 
 .subtitulo {
     font-style: italic;
     margin-top: 15px;
-    color: #d8bbff;
+    color: #a3b8a6;
 }
 
 /* Layout em Colunas */
@@ -114,14 +121,14 @@ body {
 }
 
 .header-post {
-    border-bottom: 1px solid #ddd;
+    border-bottom: 1px solid #d1d6d2;
     padding-bottom: 15px;
     margin-bottom: 20px;
 }
 
 .autor {
     font-size: 14px;
-    color: #666;
+    color: #556358;
     margin-top: 5px;
 }
 
@@ -130,30 +137,34 @@ body {
     font-size: 18px;
 }
 
-/* Imagens e Galeria */
-.container-imagem-post {
-    margin: 20px 0;
-    text-align: center;
-}
-
-.imagem-post {
-    max-width: 100%;
+/* Banner Temático sem precisar de arquivo de imagem */
+.banner-tematico {
+    background-color: #232d25;
+    color: #eab63e;
+    border-left: 5px solid #d4a328;
+    padding: 15px 20px;
     border-radius: 6px;
-    border: 2px solid #252529;
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
 }
 
-.legenda-imagem {
-    display: block;
-    font-size: 13px;
-    font-style: italic;
-    color: #555;
-    margin-top: 6px;
+.emoji-banner {
+    font-size: 32px;
 }
 
+.banner-tematico p {
+    margin: 0;
+    font-size: 15px;
+    color: #f4f4f0;
+}
+
+/* Galeria de Evidências */
 .galeria-post {
     margin-top: 30px;
     padding-top: 20px;
-    border-top: 1px solid #ddd;
+    border-top: 1px solid #d1d6d2;
 }
 
 .grid-galeria {
@@ -163,12 +174,29 @@ body {
     margin-top: 15px;
 }
 
-.imagem-galeria {
-    width: 100%;
-    height: 150px;
-    object-fit: cover;
+.card-evidencia {
+    background-color: #f2f4f1;
+    border: 1px solid #b7c4b9;
     border-radius: 6px;
-    border: 1px solid #333;
+    padding: 15px;
+    text-align: center;
+}
+
+.icone-card {
+    font-size: 32px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.card-evidencia h4 {
+    color: #232d25;
+    margin-bottom: 5px;
+}
+
+.legenda-imagem {
+    display: block;
+    font-size: 13px;
+    color: #4a5d4e;
 }
 
 /* Barra Lateral */
@@ -180,8 +208,8 @@ body {
 
 .widget-blog h3 {
     margin-bottom: 12px;
-    color: #4a154b;
-    border-bottom: 2px solid #4a154b;
+    color: #2c382e;
+    border-bottom: 2px solid #d4a328;
     padding-bottom: 5px;
 }
 
@@ -195,7 +223,7 @@ body {
 
 .widget-blog a {
     text-decoration: none;
-    color: #6f2232;
+    color: #3a5a40;
     font-weight: bold;
 }
 
@@ -204,40 +232,48 @@ body {
     text-align: center;
     margin-top: 40px;
     padding: 20px;
-    background-color: #1a1a1d;
-    color: #aaa;
+    background-color: #141a15;
+    color: #a3b8a6;
     border-radius: 8px;
     font-size: 14px;
 }
 
-/* --- MODO ESCURO GÓTICO --- */
+/* --- MODO ESCURO (MODO INFECTADO) --- */
 body.modo-escuro {
-    background-color: #0d0d0f;
-    color: #e4e4e7;
+    background-color: #0b0e0c;
+    color: #dce3dd;
 }
 
 body.modo-escuro .post-blog,
 body.modo-escuro .widget-blog {
-    background-color: #18181b;
-    color: #e4e4e7;
-    border: 1px solid #3f3f46;
+    background-color: #161d17;
+    color: #dce3dd;
+    border: 1px solid #2f3e31;
+}
+
+body.modo-escuro .card-evidencia {
+    background-color: #1f2921;
+    border-color: #3d4f40;
+}
+
+body.modo-escuro .card-evidencia h4 {
+    color: #eab63e;
 }
 
 body.modo-escuro .autor,
 body.modo-escuro .legenda-imagem {
-    color: #a1a1aa;
+    color: #9eb0a1;
 }
 
 body.modo-escuro .widget-blog h3 {
-    color: #d8bbff;
-    border-color: #d8bbff;
+    color: #eab63e;
 }
 
 body.modo-escuro .widget-blog a {
-    color: #e0aaff;
+    color: #a3b8a6;
 }
 
-/* Responsividade para celulares */
+/* Responsividade */
 @media (max-width: 768px) {
     .layout-blog {
         grid-template-columns: 1fr;
@@ -246,4 +282,3 @@ body.modo-escuro .widget-blog a {
         grid-template-columns: 1fr;
     }
 }
-

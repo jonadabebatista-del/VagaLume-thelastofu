@@ -137,7 +137,7 @@ body {
     font-size: 18px;
 }
 
-/* Banner Temático sem precisar de arquivo de imagem */
+/* Banner Temático */
 .banner-tematico {
     background-color: #232d25;
     color: #eab63e;
@@ -197,6 +197,47 @@ body {
     display: block;
     font-size: 13px;
     color: #4a5d4e;
+}
+
+/* Caixa de Texto / Formulário */
+.formulario-contato {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #d1d6d2;
+}
+
+.formulario-contato form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.formulario-contato input,
+.formulario-contato textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #4a5d4e;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 15px;
+    background-color: #f9faf9;
+    color: #1c211d;
+}
+
+.formulario-contato button {
+    background-color: #d4a328;
+    color: #141a15;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.formulario-contato button:hover {
+    background-color: #eab63e;
 }
 
 /* Barra Lateral */
@@ -271,6 +312,13 @@ body.modo-escuro .widget-blog h3 {
 
 body.modo-escuro .widget-blog a {
     color: #a3b8a6;
+}
+
+body.modo-escuro .formulario-contato input,
+body.modo-escuro .formulario-contato textarea {
+    background-color: #1f2921;
+    color: #dce3dd;
+    border-color: #d4a328;
 }
 
 /* Responsividade */

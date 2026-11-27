@@ -6,14 +6,14 @@ const btnLeituraVoz = document.getElementById('btnLeituraVoz');
 const body = document.body;
 const textoConteudo = document.getElementById('textoConteudo');
 
-// --- 1. CONFIGURAÇÃO DO MODO ESCURO GÓTICO ---
+// --- 1. CONFIGURAÇÃO DO MODO ESCURO (MODO INFECTADO) ---
 btnModoEscuro.addEventListener('click', () => {
     body.classList.toggle('modo-escuro');
    
     if(body.classList.contains('modo-escuro')) {
-        btnModoEscuro.textContent = 'Modo Comum 🕯️';
+        btnModoEscuro.textContent = 'Modo Luz do Dia ☀️';
     } else {
-        btnModoEscuro.textContent = 'Alternar Modo Gótico ⚰️';
+        btnModoEscuro.textContent = 'Alternar Modo Infectado 🔦';
     }
 });
 
@@ -37,11 +37,11 @@ btnDiminuirFonte.addEventListener('click', () => {
 function atualizarTamanhoFonte() {
     textoConteudo.style.fontSize = `${tamanhoFonteAtual}px`;
    
-    const elementosInternos = textoConteudo.querySelectorAll('p, h2, h3, strong, span');
+    const elementosInternos = textoConteudo.querySelectorAll('p, h2, h3, h4, strong, span');
     elementosInternos.forEach(elemento => {
         if (elemento.tagName === 'H2') {
             elemento.style.fontSize = `${tamanhoFonteAtual + 6}px`;
-        } else if (elemento.tagName === 'H3') {
+        } else if (elemento.tagName === 'H3' || elemento.tagName === 'H4') {
             elemento.style.fontSize = `${tamanhoFonteAtual + 3}px`;
         } else {
             elemento.style.fontSize = `${tamanhoFonteAtual}px`;
@@ -56,7 +56,7 @@ let sinteseVoz;
 btnLeituraVoz.addEventListener('click', () => {
     if (executandoLeitura) {
         window.speechSynthesis.cancel();
-        btnLeituraVoz.textContent = 'Ouvir Texto 🔊';
+        btnLeituraVoz.textContent = 'Ouvir Transmissão 🔊';
         executandoLeitura = false;
         return;
     }
@@ -66,16 +66,15 @@ btnLeituraVoz.addEventListener('click', () => {
     if (textoParaLer.trim() !== "") {
         sinteseVoz = new SpeechSynthesisUtterance(textoParaLer);
         sinteseVoz.lang = 'pt-BR';
-        sinteseVoz.rate = 0.9;
+        sinteseVoz.rate = 0.95;
 
         sinteseVoz.onend = () => {
-            btnLeituraVoz.textContent = 'Ouvir Texto 🔊';
+            btnLeituraVoz.textContent = 'Ouvir Transmissão 🔊';
             executandoLeitura = false;
         };
 
         window.speechSynthesis.speak(sinteseVoz);
-        btnLeituraVoz.textContent = 'Parar Leitura ⏹️';
+        btnLeituraVoz.textContent = 'Parar Transmissão ⏹️';
         executandoLeitura = true;
     }
 });
-
